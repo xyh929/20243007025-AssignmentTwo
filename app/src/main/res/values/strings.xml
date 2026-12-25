@@ -1,1 +1,21 @@
-<resources><string name="app_name">Whack-a-Mole</string><string name="start_game">Start Game</string><string name="leaderboard">Leaderboard</string><string name="main_menu">Main Menu</string><string name="save_score">Save Score</string><string name="player_name">Player name</string><string name="score_format">Score: %1$d</string><string name="time_format">Time: %1$d s</string><string name="empty_hole">Empty hole</string><string name="mole_visible">Mole! Tap to score.</string><string name="game_over">Game Over!</string><string name="name_required">Please enter your name</string><string name="no_scores">No scores yet. Play a game!</string><string name="play_again">Play Again</string><string name="instructions">Tap the moles before they disappear! You have 30 seconds.</string></resources>
+<resources>
+    <string name="app_name">Whack-a-Mole</string>
+    <string name="play">Play Game</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="submit">Submit</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="time_format">Time: %1$d</string>
+    <string name="name">Enter name</string>
+    <string name="colour">Avatar Colour</string>
+    <string name="required">Please enter a name</string>
+    <string name="choose">Please choose an avatar</string>
+    <string name="scored">%1$s scored:</string>
+    <string name="empty">Empty hole</string>
+    <string name="hit">Tap the mole</string>
+    <string name="grey">Grey</string>
+    <string name="blue">Blue</string>
+    <string name="orange">Orange</string>
+    <string name="green">Green</string>
+    <string name="purple">Purple</string>
+    <string name="pink">Pink</string>
+</resources>
