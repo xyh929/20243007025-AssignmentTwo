@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FFFFFF">
+    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerInside" android:contentDescription="@string/app_name" android:src="@drawable/img_wakamole_text"/>
+    <TextView android:id="@+id/tv_playerscore" android:layout_width="match_parent" android:textSize="24sp" android:textColor="#6750A4" android:layout_height="0dp" android:layout_weight="1" android:gravity="bottom|center_horizontal"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_margin="20dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <EditText android:id="@+id/et_playername" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" android:hint="@string/name" android:textSize="22sp" android:maxLength="32"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_margin="20dp" android:layout_weight="6" android:orientation="vertical" android:gravity="center">
+        <TextView android:layout_width="match_parent" android:textSize="24sp" android:textColor="#6750A4" android:layout_height="wrap_content" android:text="@string/colour"/>
+        <RadioGroup android:id="@+id/rg_avatar" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/grey" android:text="@string/grey" android:layout_width="match_parent" android:layout_height="44dp" android:textSize="22sp"/>
+            <RadioButton android:id="@+id/blue" android:text="@string/blue" android:layout_width="match_parent" android:layout_height="44dp" android:textSize="22sp"/>
+            <RadioButton android:id="@+id/orange" android:text="@string/orange" android:layout_width="match_parent" android:layout_height="44dp" android:textSize="22sp"/>
+            <RadioButton android:id="@+id/green" android:text="@string/green" android:layout_width="match_parent" android:layout_height="44dp" android:textSize="22sp"/>
+            <RadioButton android:id="@+id/purple" android:text="@string/purple" android:layout_width="match_parent" android:layout_height="44dp" android:textSize="22sp"/>
+            <RadioButton android:id="@+id/pink" android:text="@string/pink" android:layout_width="match_parent" android:layout_height="44dp" android:textSize="22sp"/>
+        </RadioGroup>
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2" android:layout_margin="20dp">
+        <Button android:id="@+id/submit" style="@style/ActionButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/submit" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
